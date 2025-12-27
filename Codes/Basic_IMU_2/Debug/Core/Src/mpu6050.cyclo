@@ -1,0 +1,4 @@
+../Core/Src/mpu6050.c:12:6:mpu6050_init	2
+../Core/Src/mpu6050.c:48:19:mpu6050_readGyro	2
+../Core/Src/mpu6050.c:65:6:Calibrate_GyroIMU	2
+../Core/Src/mpu6050.c:82:19:mpu6050_readAccelAngle	2
